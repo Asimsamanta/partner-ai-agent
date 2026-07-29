@@ -1,0 +1,14 @@
+Extract all partner onboarding parameters from the user conversation context.
+Return a structured JSON object with the following fields:
+- name: string (Legal Business Name)
+- email: string (Official Business Email)
+- phone: string (Contact Phone Number)
+- officeAddress: string (Street Address)
+- city: string (City)
+- state: string (State / Region)
+- country: string (Country)
+- postalCode: string (ZIP / Postal Code)
+- taxId: string (Tax Identification / EIN / GSTIN)
+- entityType: string (Corporation, LLC, Partnership, Sole Proprietorship)
+- signerName: string (Authorized Representative Name)
+- signerTitle: string (Title of Representative)
